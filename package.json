@@ -1,0 +1,8 @@
+{
+  "name": "lembretes-telegram-verta",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node lembretes/test-logic.js", "start": "node lembretes/run.js" },
+  "dependencies": { "firebase-admin": "^12.6.0" }
+}
